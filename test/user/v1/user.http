@@ -1,0 +1,24 @@
+###
+GRPC localhost:9000/user.v1.UserService/Register
+
+{
+  "email": "487720673@qq.com",
+  "password": "password123",
+  "nickname": "ssfdgsg"
+}
+
+###
+GRPC localhost:9000/user.v1.UserService/Login
+
+{
+  "email": "487720673@qq.com",
+  "password": "password123"
+}
+
+
+###
+GRPC localhost:9000/user.v1.UserService/GetUser
+
+{
+  "user_id": "81c5e7ef-0b5a-40c9-b633-4007b7671bd2"
+}
